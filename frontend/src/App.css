@@ -20,18 +20,26 @@
 .navbar {
   background: white;
   border-radius: 40px;
-  padding: 8px 12px;
+  padding: 8px 12px 8px 32px;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 32px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.5);
 }
 
-.nav-icon {
-  color: black;
-  cursor: pointer;
-  padding: 4px;
-  margin-left: 8px;
+.nav-link {
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.nav-link:hover {
+  color: #5b406b;
+  transform: translateY(-2px);
 }
 
 .nav-btn {
@@ -49,32 +57,6 @@
 
 .nav-btn:hover {
   transform: translateY(-2px);
-}
-
-.btn-intro {
-  background: #000;
-  color: #e0ffff;
-  border: 1px solid rgba(0, 255, 255, 0.4);
-  box-shadow: 0 0 15px rgba(0,255,255,0.2);
-}
-
-.search-bar {
-  display: flex;
-  align-items: center;
-  background: #0a0a0a;
-  border-radius: 30px;
-  padding: 8px 16px;
-  color: #888;
-}
-
-.search-input {
-  background: transparent;
-  border: none;
-  outline: none;
-  color: white;
-  padding-left: 8px;
-  width: 80px;
-  font-family: 'Inter', sans-serif;
 }
 
 .btn-join {
@@ -108,7 +90,8 @@
   align-items: center;
   position: relative;
   width: 100%;
-  margin-top: -5vh;
+  margin-top: 4vh;
+  z-index: 1;
 }
 
 .title-container {
@@ -124,7 +107,7 @@
   display: flex;
   justify-content: center;
   width: 100%;
-  font-size: 18vw;
+  font-size: 16vw;
   line-height: 1;
   font-weight: 900;
   color: white;
@@ -136,21 +119,21 @@
   display: flex;
   justify-content: space-between;
   width: 65%;
-  font-size: 18vw;
+  font-size: 16vw;
   line-height: 1;
   font-weight: 900;
   margin: 0;
   font-family: 'Norwester', 'Impact', 'Oswald', sans-serif;
-  background: linear-gradient(180deg, #dafffb 0%, rgba(218, 255, 251, 0.05) 100%);
+  background: linear-gradient(180deg, #dafffb 0%, #0a0a0c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  opacity: 0.8;
+  opacity: 1;
   margin-top: 0;
 }
 
 /* Gradient text requires the background on the spans to work perfectly across flex */
 .title-labs span {
-  background: linear-gradient(180deg, #dafffb 0%, rgba(218, 255, 251, 0.05) 100%);
+  background: linear-gradient(180deg, #dafffb 0%, #0a0a0c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -220,6 +203,30 @@
   left: 0;
   pointer-events: none;
   z-index: 0;
+  overflow: hidden;
+}
+
+.nn-left {
+  position: absolute;
+  bottom: -5vh;
+  left: -5vw;
+  width: 50vw;
+  max-width: 600px;
+  min-width: 300px;
+  opacity: 0.8;
+  mix-blend-mode: screen;
+}
+
+.nn-right {
+  position: absolute;
+  top: -5vh;
+  right: -5vw;
+  width: 50vw;
+  max-width: 600px;
+  min-width: 300px;
+  opacity: 0.8;
+  transform: rotate(180deg);
+  mix-blend-mode: screen;
 }
 
 /* Responsive adjustments */
