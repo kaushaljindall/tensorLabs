@@ -47,14 +47,7 @@ const NetworkBackground = () => (
 
 const Logo = () => (
   <div className="logo">
-    <svg width="28" height="38" viewBox="0 0 28 38" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M4 2 L24 2 L12 18 L24 34 L4 34" stroke="white" strokeWidth="3" strokeLinecap="square" strokeLinejoin="miter"/>
-      <line x1="4" y1="2" x2="4" y2="34" stroke="white" strokeWidth="3" />
-    </svg>
-    <div className="logo-text">
-      <span>ENSOR</span>
-      <span>ABS</span>
-    </div>
+    <img src="/TensorLabs (W).png" alt="TensorLabs Logo" className="logo-image" />
   </div>
 );
 
@@ -82,7 +75,7 @@ function App() {
       <div className="hero-content">
         <div className="title-container">
           <div className="title-tensor">
-            <span>T</span><span>E</span><span>N</span><span>S</span><span>O</span><span>R</span>
+            TENSOR
           </div>
           <div className="title-labs">
             <span>L</span><span>A</span><span>B</span><span>S</span>
