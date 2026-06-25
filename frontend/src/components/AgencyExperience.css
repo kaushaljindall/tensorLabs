@@ -1,0 +1,226 @@
+.agency-container {
+  position: relative;
+  width: 100%;
+  background: transparent;
+  z-index: 5;
+  padding-bottom: 150px;
+}
+
+.agency-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 5vw;
+}
+
+.section-capabilities {
+  background-color: #0a0a0e; /* Slightly lighter/bluish dark to differentiate from body #050505 */
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 50px 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 50px rgba(0,0,0,0.8);
+  position: relative;
+  z-index: 10;
+}
+
+.section-solutions {
+  /* This section stays transparent to show the global body #050505 background */
+  position: relative;
+  z-index: 5;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.section-header.align-left {
+  text-align: left;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.section-supertitle {
+  color: #ff6f00; /* TensorFlow Orange accent */
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.cinematic-heading {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 4.5rem;
+  letter-spacing: -1.5px;
+  color: #fff;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.cinematic-heading.text-left {
+  text-align: left;
+}
+
+/* Modules Grid */
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.command-module {
+  position: relative;
+  background: rgba(20, 20, 25, 0.4);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 40px 30px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.4s ease, background 0.4s ease;
+}
+
+.command-module:hover {
+  border-color: rgba(255, 111, 0, 0.4);
+  background: rgba(30, 20, 15, 0.6);
+}
+
+.module-glow {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 1px;
+  box-shadow: 0 0 20px 5px rgba(255, 111, 0, 0);
+  transition: all 0.4s ease;
+}
+
+.command-module:hover .module-glow {
+  box-shadow: 0 0 40px 15px rgba(255, 111, 0, 0.3);
+}
+
+.module-content h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.module-content p {
+  font-size: 1rem;
+  color: #a0a0a0;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Solutions Grid */
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.solution-panel {
+  width: 100%;
+  height: 350px;
+  background: rgba(15, 15, 18, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(15px);
+}
+
+.panel-ui {
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  background: #08080a;
+  display: flex;
+  flex-direction: column;
+  box-shadow: inset 0 0 40px rgba(0,0,0,0.5);
+}
+
+.ui-header {
+  height: 45px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 10px;
+}
+
+.ui-header .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ui-body {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ui-body h3 {
+  font-size: 2rem;
+  font-weight: 300;
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 40px;
+}
+
+.mock-data-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bar {
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.b1 { background: #ff6f00; }
+.b2 { background: #dafffb; }
+.b3 { background: #5b406b; }
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .modules-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .solutions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .modules-grid {
+    grid-template-columns: 1fr;
+  }
+  .cinematic-heading {
+    font-size: 3rem;
+  }
+}

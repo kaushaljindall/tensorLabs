@@ -1,0 +1,486 @@
+You are a Creative Director, Motion Designer, and Senior Frontend Engineer specializing in immersive storytelling experiences.
+
+Design a premium "How TensorLabs Works" section that feels like an Apple keynote mixed with an Awwwards Website of the Day winner.
+
+This is NOT a normal section.
+
+This is a scroll-driven storytelling experience.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CONCEPT
+
+The section occupies the entire viewport.
+
+The LEFT side contains the content.
+
+The RIGHT side contains ONE sticky interactive 3D animation.
+
+The right side NEVER changes position.
+
+Only the animation inside it transforms as the user scrolls.
+
+The left side scrolls through different stages of our workflow.
+
+Every stage updates the right-side visualization with smooth cinematic transitions.
+
+No page jumps.
+
+No fade between sections.
+
+Everything morphs naturally.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+LAYOUT
+
+Left Side (40%)
+
+Large step number
+
+Minimal premium typography
+
+Small elegant description
+
+One key insight
+
+Very clean spacing
+
+Right Side (60%)
+
+Sticky full-height canvas
+
+WebGL / Three.js
+
+3D objects
+
+Particles
+
+Lighting
+
+Neural energy
+
+This canvas remains fixed while scrolling.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DESIGN LANGUAGE
+
+Continue the exact Hero aesthetic.
+
+Premium matte black background
+
+Soft blue and TensorFlow orange glow
+
+Volumetric lighting
+
+Glassmorphism
+
+Floating particles
+
+Neural grid
+
+Noise texture
+
+Premium gradients
+
+Huge whitespace
+
+No borders
+
+No generic cards
+
+No templates
+
+Every frame should look like a wallpaper.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SCROLL STORY
+
+STEP 01
+
+UNDERSTAND
+
+Headline
+
+Understanding Your Vision
+
+Description
+
+Every great AI product begins with understanding your business, users, challenges, and opportunities.
+
+RIGHT SIDE ANIMATION
+
+Two holographic humans sit across a futuristic table.
+
+Business ideas appear as floating holographic cards.
+
+Cards slowly move toward the center.
+
+An AI core begins glowing.
+
+The camera slowly rotates.
+
+Ambient particles float around.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 02
+
+COLLECT DATA
+
+Headline
+
+Data Becomes Intelligence
+
+RIGHT SIDE
+
+Massive floating RAW DATA cubes.
+
+Thousands of glowing particles leave the cubes.
+
+Particles travel through transparent pipelines.
+
+The dirty particles dissolve.
+
+The output becomes beautiful glowing CLEAN DATA cubes.
+
+Energy pulses through the pipes.
+
+Everything feels alive.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 03
+
+TRAIN THE MODEL
+
+Headline
+
+Teaching Machines to Learn
+
+RIGHT SIDE
+
+Clean data flows into a massive neural network.
+
+Every neuron lights up.
+
+Signals pulse.
+
+Weights adjust.
+
+Connections become brighter.
+
+Loss graph decreases.
+
+Accuracy graph rises.
+
+Everything updates in real time.
+
+The entire neural network breathes with subtle motion.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 04
+
+EVALUATE
+
+Headline
+
+Testing Every Prediction
+
+RIGHT SIDE
+
+A futuristic analytics dashboard.
+
+Graphs animate.
+
+Accuracy increases.
+
+Precision.
+
+Recall.
+
+F1 Score.
+
+Confusion Matrix.
+
+Prediction confidence rings.
+
+Everything updates live.
+
+Micro animations everywhere.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 05
+
+DEPLOY
+
+Headline
+
+Deploy Anywhere
+
+RIGHT SIDE
+
+The trained AI model becomes a glowing cube.
+
+Energy streams connect it to
+
+Cloud
+
+Mobile
+
+Web
+
+IoT
+
+API
+
+Edge Devices
+
+Every destination lights up as deployment completes.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 06
+
+MONITOR
+
+Headline
+
+Always Learning
+
+RIGHT SIDE
+
+A futuristic monitoring dashboard.
+
+Live requests flowing.
+
+Health indicators.
+
+Latency graphs.
+
+Model drift.
+
+Alerts.
+
+Prediction stream.
+
+Everything updates continuously.
+
+Particles move across the dashboard forever.
+
+The system never sleeps.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ANIMATION STYLE
+
+Do NOT use simple fade-ins.
+
+Use cinematic transitions.
+
+Each step morphs into the next.
+
+Objects dissolve into particles.
+
+Particles rebuild the next scene.
+
+Camera moves smoothly.
+
+Lighting changes dynamically.
+
+Use depth of field.
+
+Bloom.
+
+Soft shadows.
+
+Subtle reflections.
+
+Premium easing.
+
+Everything should feel physical.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+INTERACTION
+
+The right-side canvas stays sticky.
+
+The left-side content scrolls normally.
+
+As each text block reaches the center of the viewport:
+
+Animate the corresponding 3D scene.
+
+Animate progress on the vertical timeline.
+
+Current step glows.
+
+Previous steps dim.
+
+The transition must feel seamless.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TECH STACK
+
+React
+
+Next.js
+
+Tailwind CSS
+
+GSAP ScrollTrigger
+
+Framer Motion
+
+Three.js
+
+React Three Fiber
+
+Lenis Smooth Scroll
+
+Shaders for glow effects
+
+WebGL particles
+
+Use reusable components.
+
+Maintain 60 FPS.
+
+Optimize for desktop first.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GOAL
+
+The visitor should understand exactly how TensorLabs builds AI products without reading long paragraphs.
+
+Every scroll should reveal a new chapter.
+
+The section should feel like an interactive film, not a webpage.
+
+Target visual quality equal to Apple, Stripe, Linear, Spline, Vercel and Awwwards Website of the Day.
+
+Never generate generic layouts.
+
+Every animation should make the visitor stop scrolling and explore..cinematic-container {
+  position: relative;
+  width: 100%;
+  height: 400vh; /* 4 screens for 3 scenes */
+  background: #000;
+  z-index: 5;
+}
+
+.sticky-viewport {
+  position: sticky;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #020202; 
+}
+
+.scene {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+
+.particles-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Scene 1 */
+.scene-1 {
+  z-index: 10;
+}
+
+.cinematic-heading {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 4.5rem;
+  letter-spacing: -1.5px;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 10px 40px rgba(0,0,0,0.8);
+  margin: 0;
+  line-height: 1.1;
+  background: linear-gradient(180deg, #ffffff 0%, rgba(255,255,255,0.4) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cinematic-heading.text-left {
+  text-align: left;
+}
+
+.center-glow-particle {
+  width: 6px;
+  height: 6px;
+  background: #fff;
+  border-radius: 50%;
+  margin-top: 50px;
+  box-shadow: 0 0 20px 10px rgba(218, 255, 251, 0.4), 0 0 60px 20px rgba(218, 255, 251, 0.1);
+}
+
+/* Scene 2 */
+.scene-2 {
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 0 10vw;
+  z-index: 11;
+  pointer-events: auto;
+}
+
+.scene-content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.cinematic-desc {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 1.4rem;
+  line-height: 1.8;
+  color: #a0a0a0;
+  margin-top: 30px;
+  letter-spacing: 0.5px;
+}
+
+.visualization-area {
+  flex: 1;
+  height: 80vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tensor-cube-container {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+.tensor-cube-container:active {
+  cursor: grabbing;
+}

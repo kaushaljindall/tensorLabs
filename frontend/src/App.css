@@ -126,6 +126,7 @@
   font-family: 'Norwester', 'Impact', 'Oswald', sans-serif;
   background: linear-gradient(180deg, #dafffb 0%, #0a0a0c 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   opacity: 1;
   margin-top: 0;
@@ -135,6 +136,7 @@
 .title-labs span {
   background: linear-gradient(180deg, #dafffb 0%, #0a0a0c 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
